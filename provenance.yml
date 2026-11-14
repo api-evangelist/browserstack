@@ -11,6 +11,12 @@ artifacts:
   capabilities/browserstack-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/browserstack-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -59,14 +65,23 @@ artifacts:
   collections/browserstack.postman_collection.json:
     method: derived
     evidence: openapi/browserstack
+  compliance/browserstack-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/browserstack-conformance.yml:
     method: searched
     evidence: declared in the artifact
   conventions/browserstack-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/browserstack-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/browserstack-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/browserstack-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/browserstack-problem-types.yml:
     method: unknown
@@ -83,6 +98,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -92,7 +110,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -156,6 +174,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/browserstack-lifecycle.yml:
@@ -240,6 +261,9 @@ artifacts:
   plans/browserstack-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/browserstack-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/browserstack-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -269,6 +293,9 @@ artifacts:
     evidence: declared in the artifact
   sla/browserstack-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/browserstack-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/browserstack-api-enterprise-openid-configuration.json:
     method: unknown
